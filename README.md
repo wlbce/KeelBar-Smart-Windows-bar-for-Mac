@@ -14,7 +14,7 @@
 - **拖文件切换窗口**：把文件拖到任务条上停留约半秒，对应窗口自动前置，可以直接拖放进去。
 - **未读提醒**：Teams、Outlook、微信等有未读时，任务条显示数字角标和橙色流光，点击后停止。可在设置里改为转指定圈数或关闭。
 - **相同应用合并**：可选，每个应用一个按钮，点开再选窗口。
-- **快捷方式**：左侧可固定应用和文件夹，内置“应用程序”“系统设置”“Dock 应用”“最近使用”。
+- **快捷方式**：左侧可固定应用和文件夹，内置“应用程序”“系统设置”“Dock 应用”“最近使用”。点一下打开或前置，已经打开的不会重复打开；在最前面时再点一下最小化。
 - **窗口避让**：窗口最大化时自动停在任务栏上方，不被遮挡；双击标题栏可最大化和还原。
 - **多显示器**：每个显示器一条任务栏，也可以只在主显示器显示。
 - **自动隐藏**：可选，鼠标离开后任务栏自动收起，碰到屏幕底边再弹出。
@@ -73,6 +73,9 @@ shasum -a 256 KeelBar-*.zip
 **悬停预览只有标题、没有画面？**
 在「屏幕与系统音频录制」里允许 KeelBar。
 
+**退出后怎么再打开？**
+双击桌面上的 KeelBar 快捷方式。每次打开 KeelBar 都会自动放好这个快捷方式，并替换掉指向旧版本的那个；不需要的话可以在设置里关掉「在桌面放快捷方式」。
+
 **升级后权限失效？**
 在两个权限列表里删除旧的 KeelBar，重新添加新的 `KeelBar.app`。
 
@@ -117,7 +120,7 @@ KeelBar 没有 Dock 图标。点菜单栏上的 KeelBar 图标，或任务栏右
 - **Drag-and-hover to switch**: hold dragged files over a button for about half a second and its window comes forward, ready for the drop.
 - **Unread alerts**: when Teams, Outlook, WeChat and others have unread items, the button shows a count badge and an orange glow that keeps circling until you click it. You can switch to a fixed number of laps or turn it off.
 - **Combine windows by app** (optional): one button per app; click to pick a window.
-- **Shortcuts** on the left for apps and folders, plus built-in Applications, System Settings, Dock Apps and Recents.
+- **Shortcuts** on the left for apps and folders, plus built-in Applications, System Settings, Dock Apps and Recents. A click opens or brings forward what is already open instead of opening it again; click again while it is in front to minimize.
 - **Window fitting**: maximized windows stop above the taskbar instead of hiding behind it. Double-click a title bar to maximize and restore.
 - **Multiple displays**: a bar on every display, or only on the main one.
 - **Auto-hide** (optional): the bar slides away when the pointer leaves and returns when you touch the bottom edge of the screen.
@@ -175,6 +178,9 @@ In System Settings → Privacy & Security → Accessibility, turn KeelBar off an
 
 **Hover previews have no image.**
 Allow KeelBar under Screen & System Audio Recording.
+
+**How do I reopen it after quitting?**
+Double-click the KeelBar shortcut on the Desktop. Each launch puts it there and replaces one that points at an older copy. Turn off “Keep a Shortcut on the Desktop” in Settings if you don't want it.
 
 **Permissions stopped working after an update.**
 Remove the old KeelBar from both permission lists and add the new `KeelBar.app`.

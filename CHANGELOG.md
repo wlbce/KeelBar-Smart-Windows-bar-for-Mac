@@ -1,8 +1,10 @@
 # 更新日志 / Changelog
 
-## 4.1 (120)
+## 4.2 (132)
 
 ### 新增 / Added
+- 桌面快捷方式：每次打开时在桌面放一个指向当前这份应用的快捷方式，旧的自动替换；退出后双击它即可重新打开。可在设置里关闭。
+  Desktop shortcut: each launch keeps a shortcut on the Desktop that opens the copy you just ran, replacing an older one, so you can reopen the app after quitting. Turn it off in Settings.
 - 拖动排序：按住任务条左右拖动即可调整顺序，同一应用的窗口会一起移动；顺序会被记住，重启后仍然有效。
   Drag to reorder: hold a task button and drag it left or right. Windows of the same app move together, and the order is remembered across restarts.
 - 预览上的关闭按钮：鼠标移进悬停预览，右上角出现 ✕，点击即可关闭该窗口；点缩略图其他位置切换到该窗口。多窗口预览卡片同样支持。
@@ -29,10 +31,22 @@
   A click on a task button now takes effect when you release the mouse, so clicks and drags can be told apart.
 - 使用手册按当前功能重写，去掉已删除的选项说明。
   The in-app User Guide has been rewritten for the current features, and removed options are no longer described.
+- 左侧快捷方式：已经打开的应用或文件夹不会重复打开，而是把窗口前置；窗口已在最前面时再点一下即可最小化。
+  Shortcuts: an app or folder that is already open is brought forward instead of being opened again, and clicking it while it is in front minimizes it.
 
 ### 修复 / Fixed
+- 前台有其他应用（例如 PowerPoint）时，点击最小化的窗口（例如 Outlook）会先闪一下前台应用的内容，再显示目标窗口。
+  Restoring a minimized window (for example Outlook) while another app (for example PowerPoint) was in front briefly flashed that app's window before showing the restored one.
 - 计算器等窗口较小的应用不出现在任务栏上（包括最小化之后）。
   Apps with small windows, such as Calculator, did not appear on the bar, including after being minimized.
+- 双击标题栏的判定范围过大：标题栏下方的正文（例如双击选词）也会让窗口缩放。现在按每个窗口实际的标题栏高度判断。
+  Double-clicking just below the title bar, for example to select a word, could zoom the window. The title bar area now matches each window's actual title bar height.
+- OneDrive 等云盘里的文件夹刚打开时可能识别不到，导致点击快捷方式又打开一个新窗口。
+  A folder in OneDrive or other cloud storage was sometimes not recognized right after opening, so clicking its shortcut opened a second window.
+- 有时某个应用的窗口已经在最前面，点击仍被当作“在后面”，或者应用被激活了但窗口仍被别的窗口挡住。
+  A window that was already in front was sometimes treated as covered, and an app could become active while its window stayed behind another app's window.
+- 弹出菜单、Dock 应用弹窗和悬停预览的圆角处会露出白色方角。
+  Popup menus, the Dock Apps popup and the hover preview showed white square corners behind their rounded edges.
 
 ## 4.0 (111) — 首个公开版本 / First public release
 
